@@ -1,8 +1,14 @@
+# NOTE: ember deps ARE inherited, other flavours deps are NOT. Mess reads exactly two dep lists: this file (which install.sh copies to config/current_flavour/) and the base ember one (config/deps.*, linked in for every flavour) — so anything ember already provides is available here for free.
+# But a PARENT flavour contributes no deps: its installer only copies config/, migrations and templates. So every dep that community (and its parent social) adds ON TOP of ember and that this flavour wants must be repeated below.
+
 # bonfire = "https://github.com/bonfire-networks/bonfire"
 ember = "https://github.com/bonfire-networks/ember"
 community = "https://github.com/bonfire-networks/community"
+social = "https://github.com/bonfire-networks/social"
 
 bonfire_open_science = "https://github.com/bonfire-networks/bonfire_open_science"
+
+# bonfire_ghost = "https://github.com/bonfire-networks/bonfire_ghost"
 
 bonfire_messages = "https://github.com/bonfire-networks/bonfire_messages"
 bonfire_ui_messages = "https://github.com/bonfire-networks/bonfire_ui_messages"
