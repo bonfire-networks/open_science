@@ -39,7 +39,7 @@ bonfire_ui_groups = "https://github.com/bonfire-networks/bonfire_ui_groups"
 bonfire_ui_topics = "https://github.com/bonfire-networks/bonfire_ui_topics"
 
 bonfire_geolocate = "https://github.com/bonfire-networks/bonfire_geolocate"
-# bonfire_gatherings = "https://github.com/bonfire-networks/bonfire_gatherings"
+bonfire_gatherings = "https://github.com/bonfire-networks/bonfire_gatherings"
 
 bonfire_translation = "https://github.com/bonfire-networks/bonfire_translation"
 
